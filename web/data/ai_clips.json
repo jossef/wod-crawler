@@ -1,0 +1,1224 @@
+{
+  "run": {
+    "raw": "run.mp4",
+    "prompt": "running, side view, tracking camera",
+    "clip": {
+      "slug": "ai-run",
+      "start": 1.875,
+      "end": 3.875,
+      "loop_err": 16.23,
+      "crop": [
+        20,
+        78,
+        816,
+        816
+      ],
+      "studio": [
+        236,
+        235,
+        238
+      ]
+    },
+    "max_clip": 2.0,
+    "track": true
+  },
+  "echo-bike": {
+    "raw": "echo-bike.mp4",
+    "clip": {
+      "slug": "ai-echo-bike",
+      "start": 1.167,
+      "end": 2.917,
+      "loop_err": 4.27,
+      "crop": [
+        116,
+        124,
+        788,
+        788
+      ],
+      "studio": [
+        231,
+        230,
+        232
+      ]
+    }
+  },
+  "v-up": {
+    "raw": "v-up.mp4",
+    "clip": {
+      "slug": "ai-v-up",
+      "start": 0.917,
+      "end": 4.167,
+      "loop_err": 4.08,
+      "crop": [
+        -57,
+        -5,
+        1058,
+        1058
+      ],
+      "studio": [
+        235,
+        233,
+        233
+      ]
+    },
+    "speed": 1.8
+  },
+  "plank": {
+    "raw": "plank.mp4",
+    "clip": {
+      "slug": "ai-plank",
+      "start": 1.667,
+      "end": 4.875,
+      "loop_err": 12.35,
+      "crop": [
+        -15,
+        111,
+        962,
+        962
+      ],
+      "studio": [
+        250,
+        250,
+        250
+      ]
+    }
+  },
+  "tuck-up": {
+    "raw": "tuck-up.mp4",
+    "clip": {
+      "slug": "ai-tuck-up",
+      "start": 0.5,
+      "end": 5.5,
+      "loop_err": 15.82,
+      "crop": [
+        -22,
+        32,
+        1008,
+        1008
+      ],
+      "studio": [
+        237,
+        234,
+        234
+      ]
+    },
+    "speed": 1.7
+  },
+  "bent-over-row": {
+    "raw": "bent-over-row.mp4",
+    "clip": {
+      "slug": "ai-bent-over-row",
+      "start": 1.667,
+      "end": 2.958,
+      "loop_err": 5.75,
+      "crop": [
+        72,
+        122,
+        816,
+        816
+      ],
+      "studio": [
+        242,
+        242,
+        242
+      ]
+    }
+  },
+  "devil-press": {
+    "raw": "devil-press.mp4",
+    "generated": "2026-12-03",
+    "clip": {
+      "slug": "ai-devil-press",
+      "start": 0.75,
+      "end": 5.333,
+      "loop_err": 9.12,
+      "crop": [
+        41,
+        -31,
+        958,
+        958
+      ],
+      "studio": [
+        233,
+        230,
+        228
+      ]
+    },
+    "prefer": true,
+    "speed": 1.4
+  },
+  "russian-twist": {
+    "raw": "russian-twist.mp4",
+    "clip": {
+      "slug": "ai-russian-twist",
+      "start": 1.167,
+      "end": 3.75,
+      "loop_err": 9.97,
+      "crop": [
+        167,
+        171,
+        734,
+        734
+      ],
+      "studio": [
+        241,
+        240,
+        241
+      ]
+    }
+  },
+  "bulgarian-split-squat": {
+    "raw": "bulgarian-split-squat.mp4",
+    "clip": {
+      "slug": "ai-bulgarian-split-squat",
+      "start": 1.792,
+      "end": 4.417,
+      "loop_err": 1.89,
+      "crop": [
+        214,
+        106,
+        812,
+        812
+      ],
+      "studio": [
+        243,
+        241,
+        241
+      ]
+    }
+  },
+  "renegade-row": {
+    "raw": "renegade-row.mp4",
+    "clip": {
+      "slug": "ai-renegade-row",
+      "start": 0.917,
+      "end": 4.792,
+      "loop_err": 7.91,
+      "crop": [
+        5,
+        153,
+        830,
+        830
+      ],
+      "studio": [
+        242,
+        242,
+        243
+      ]
+    }
+  },
+  "single-leg-deadlift": {
+    "raw": "single-leg-deadlift.mp4",
+    "clip": {
+      "slug": "ai-single-leg-deadlift",
+      "start": 1.083,
+      "end": 5.625,
+      "loop_err": 2.17,
+      "crop": [
+        86,
+        38,
+        884,
+        884
+      ],
+      "studio": [
+        247,
+        246,
+        245
+      ]
+    }
+  },
+  "sled-push": {
+    "raw": "sled-push.mp4",
+    "track": true,
+    "max_clip": 2.0,
+    "clip": {
+      "slug": "ai-sled-push",
+      "start": 0.542,
+      "end": 2.542,
+      "loop_err": 18.54,
+      "crop": [
+        -37,
+        19,
+        1062,
+        1062
+      ],
+      "studio": [
+        239,
+        239,
+        240
+      ]
+    }
+  },
+  "hollow-rock": {
+    "raw": "hollow-rock.mp4",
+    "generated": "2026-12-03",
+    "clip": {
+      "slug": "ai-hollow-rock",
+      "start": 0.375,
+      "end": 1.583,
+      "loop_err": 2.19,
+      "crop": [
+        -4,
+        94,
+        976,
+        976
+      ],
+      "studio": [
+        246,
+        244,
+        245
+      ]
+    },
+    "prefer": true
+  },
+  "wall-sit": {
+    "raw": "wall-sit.mp4",
+    "clip": {
+      "slug": "ai-wall-sit",
+      "start": 0.792,
+      "end": 5.292,
+      "loop_err": 2.38,
+      "crop": [
+        83,
+        83,
+        858,
+        858
+      ],
+      "studio": [
+        232,
+        232,
+        232
+      ]
+    }
+  },
+  "pendlay-row": {
+    "raw": "pendlay-row.mp4",
+    "generated": "2026-12-03",
+    "prefer": true,
+    "clip": {
+      "slug": "ai-pendlay-row",
+      "start": 2.083,
+      "end": 3.542,
+      "loop_err": 4.99,
+      "crop": [
+        152,
+        294,
+        624,
+        624
+      ],
+      "studio": [
+        249,
+        247,
+        248
+      ]
+    }
+  },
+  "cossack-squat": {
+    "raw": "cossack-squat.mp4",
+    "clip": {
+      "slug": "ai-cossack-squat",
+      "start": 0.375,
+      "end": 5.417,
+      "loop_err": 46.88,
+      "crop": [
+        44,
+        50,
+        876,
+        876
+      ],
+      "studio": [
+        245,
+        243,
+        244
+      ]
+    }
+  },
+  "sandbag-squat": {
+    "raw": "sandbag-squat.mp4",
+    "clip": {
+      "slug": "ai-sandbag-squat",
+      "start": 4.25,
+      "end": 5.792,
+      "loop_err": 4.23,
+      "crop": [
+        6,
+        34,
+        940,
+        940
+      ],
+      "studio": [
+        235,
+        233,
+        232
+      ]
+    }
+  },
+  "side-crunch": {
+    "raw": "side-crunch.mp4",
+    "clip": {
+      "slug": "ai-side-crunch",
+      "start": 2.917,
+      "end": 5.042,
+      "loop_err": 2.68,
+      "crop": [
+        90,
+        58,
+        876,
+        876
+      ],
+      "studio": [
+        235,
+        235,
+        237
+      ]
+    }
+  },
+  "plate-pinch": {
+    "raw": "plate-pinch.mp4",
+    "clip": {
+      "slug": "ai-plate-pinch",
+      "start": 0.75,
+      "end": 5.583,
+      "loop_err": 15.25,
+      "crop": [
+        -3,
+        9,
+        966,
+        966
+      ],
+      "studio": [
+        243,
+        245,
+        245
+      ]
+    }
+  },
+  "x-up": {
+    "raw": "x-up.mp4",
+    "clip": {
+      "slug": "ai-x-up",
+      "start": 0.958,
+      "end": 5.5,
+      "loop_err": 1.87,
+      "crop": [
+        -24,
+        -54,
+        1036,
+        1036
+      ],
+      "studio": [
+        245,
+        243,
+        241
+      ]
+    },
+    "speed": 1.4
+  },
+  "nordic-curl": {
+    "raw": "nordic-curl.mp4",
+    "clip": {
+      "slug": "ai-nordic-curl",
+      "start": 2.5,
+      "end": 5.833,
+      "loop_err": 1.91,
+      "crop": [
+        11,
+        65,
+        866,
+        866
+      ],
+      "studio": [
+        240,
+        239,
+        237
+      ]
+    }
+  },
+  "curl": {
+    "raw": "curl.mp4",
+    "clip": {
+      "slug": "ai-curl",
+      "start": 1.208,
+      "end": 4.25,
+      "loop_err": 3.08,
+      "crop": [
+        65,
+        49,
+        902,
+        902
+      ],
+      "studio": [
+        241,
+        240,
+        241
+      ]
+    }
+  },
+  "face-pull": {
+    "raw": "face-pull.mp4",
+    "clip": {
+      "slug": "ai-face-pull",
+      "start": 0.375,
+      "end": 3.458,
+      "loop_err": 1.85,
+      "crop": [
+        71,
+        -61,
+        990,
+        990
+      ],
+      "studio": [
+        235,
+        233,
+        233
+      ]
+    }
+  },
+  "z-press": {
+    "raw": "z-press.mp4",
+    "clip": {
+      "slug": "ai-z-press",
+      "start": 1.458,
+      "end": 4.417,
+      "loop_err": 2.32,
+      "crop": [
+        42,
+        50,
+        884,
+        884
+      ],
+      "studio": [
+        236,
+        234,
+        232
+      ]
+    }
+  },
+  "hip-thrust": {
+    "raw": "hip-thrust.mp4",
+    "clip": {
+      "slug": "ai-hip-thrust",
+      "start": 1.583,
+      "end": 5.417,
+      "loop_err": 3.54,
+      "crop": [
+        98,
+        168,
+        816,
+        816
+      ],
+      "studio": [
+        241,
+        241,
+        241
+      ]
+    }
+  },
+  "ski-erg": {
+    "raw": "ski-erg.mp4",
+    "clip": {
+      "slug": "ai-ski-erg",
+      "start": 0.833,
+      "end": 2.542,
+      "loop_err": 1.77,
+      "crop": [
+        62,
+        -2,
+        940,
+        940
+      ],
+      "studio": [
+        225,
+        225,
+        225
+      ]
+    }
+  },
+  "windmill": {
+    "raw": "windmill.mp4",
+    "generated": "2026-12-09",
+    "prefer": true
+  },
+  "shuttle-run": {
+    "raw": "shuttle-run.mp4",
+    "generated": "2026-12-03",
+    "prefer": true,
+    "clip": {
+      "slug": "ai-shuttle-run",
+      "start": 0.417,
+      "end": 5.5,
+      "loop_err": 18.76,
+      "crop": [
+        41,
+        53,
+        898,
+        898
+      ],
+      "studio": [
+        223,
+        224,
+        226
+      ]
+    },
+    "speed": 1.8
+  },
+  "overhead-carry": {
+    "raw": "overhead-carry.mp4",
+    "track": true,
+    "max_clip": 2.0,
+    "clip": {
+      "slug": "ai-overhead-carry",
+      "start": 2.917,
+      "end": 4.708,
+      "loop_err": 14.4,
+      "crop": [
+        31,
+        1,
+        958,
+        958
+      ],
+      "studio": [
+        243,
+        243,
+        243
+      ]
+    }
+  },
+  "sled-pull": {
+    "raw": "sled-pull.mp4",
+    "track": true,
+    "max_clip": 2.0,
+    "clip": {
+      "slug": "ai-sled-pull",
+      "start": 2.875,
+      "end": 4.875,
+      "loop_err": 26.15,
+      "crop": [
+        -57,
+        47,
+        922,
+        922
+      ],
+      "studio": [
+        240,
+        242,
+        243
+      ]
+    }
+  },
+  "devil-press-double": {
+    "raw": "devil-press-double.mp4",
+    "generated": "2026-12-09",
+    "prefer": true
+  },
+  "russian-kettlebell-swing": {
+    "raw": "russian-kettlebell-swing.mp4",
+    "generated": "2026-12-03",
+    "clip": {
+      "slug": "ai-russian-kettlebell-swing",
+      "start": 2.083,
+      "end": 4.167,
+      "loop_err": 2.2,
+      "crop": [
+        83,
+        61,
+        902,
+        902
+      ],
+      "studio": [
+        244,
+        245,
+        244
+      ]
+    },
+    "prefer": true,
+    "speed": 1.4
+  },
+  "ground-to-overhead": {
+    "raw": "ground-to-overhead.mp4",
+    "generated": "2026-12-03",
+    "clip": {
+      "slug": "ai-ground-to-overhead",
+      "start": 0.375,
+      "end": 2.625,
+      "loop_err": 3.92,
+      "crop": [
+        -8,
+        -12,
+        976,
+        976
+      ],
+      "studio": [
+        242,
+        239,
+        238
+      ]
+    },
+    "prefer": true
+  },
+  "push-press": {
+    "raw": "push-press.mp4",
+    "generated": "2026-12-09",
+    "prefer": true
+  },
+  "box-jump-over": {
+    "raw": "box-jump-over.mp4",
+    "generated": "2026-12-03",
+    "prefer": true,
+    "clip": {
+      "slug": "ai-box-jump-over",
+      "start": 0.75,
+      "end": 5.792,
+      "loop_err": 11.49,
+      "crop": [
+        71,
+        23,
+        922,
+        922
+      ],
+      "studio": [
+        238,
+        236,
+        235
+      ]
+    }
+  },
+  "jump-squat": {
+    "raw": "jump-squat.mp4",
+    "generated": "2026-12-03",
+    "clip": {
+      "slug": "ai-jump-squat",
+      "start": 4.542,
+      "end": 5.917,
+      "loop_err": 3.16,
+      "crop": [
+        9,
+        3,
+        926,
+        926
+      ],
+      "studio": [
+        231,
+        231,
+        230
+      ]
+    },
+    "prefer": true
+  },
+  "hand-release-push-up": {
+    "raw": "hand-release-push-up.mp4",
+    "generated": "2026-12-09",
+    "prefer": true
+  },
+  "goblet-squat": {
+    "raw": "goblet-squat.mp4",
+    "generated": "2026-12-03",
+    "clip": {
+      "slug": "ai-goblet-squat",
+      "start": 1.0,
+      "end": 2.792,
+      "loop_err": 2.33,
+      "crop": [
+        23,
+        27,
+        934,
+        934
+      ],
+      "studio": [
+        240,
+        239,
+        240
+      ]
+    },
+    "prefer": true
+  },
+  "box-step-over": {
+    "raw": "box-step-over.mp4",
+    "generated": "2026-12-03",
+    "prefer": true,
+    "clip": {
+      "slug": "ai-box-step-over",
+      "start": 0.583,
+      "end": 5.625,
+      "loop_err": 15.43,
+      "crop": [
+        47,
+        15,
+        922,
+        922
+      ],
+      "studio": [
+        248,
+        247,
+        248
+      ]
+    }
+  },
+  "romanian-deadlift": {
+    "raw": "romanian-deadlift.mp4",
+    "generated": "2026-12-03",
+    "clip": {
+      "slug": "ai-romanian-deadlift",
+      "start": 1.833,
+      "end": 4.708,
+      "loop_err": 3.31,
+      "crop": [
+        25,
+        29,
+        898,
+        898
+      ],
+      "studio": [
+        237,
+        236,
+        233
+      ]
+    },
+    "prefer": true
+  },
+  "knees-to-elbows": {
+    "raw": "knees-to-elbows.mp4",
+    "generated": "2026-12-03",
+    "prefer": true,
+    "speed": 1.0,
+    "clip": {
+      "slug": "ai-knees-to-elbows",
+      "start": 2.583,
+      "end": 5.208,
+      "loop_err": 5.66,
+      "crop": [
+        -62,
+        -28,
+        1004,
+        1004
+      ],
+      "studio": [
+        234,
+        234,
+        234
+      ]
+    }
+  },
+  "handstand-hold": {
+    "raw": "handstand-hold.mp4",
+    "generated": "2026-12-03",
+    "clip": {
+      "slug": "ai-handstand-hold",
+      "start": 1.25,
+      "end": 4.833,
+      "loop_err": 13.72,
+      "crop": [
+        -28,
+        -34,
+        1004,
+        1004
+      ],
+      "studio": [
+        227,
+        227,
+        227
+      ]
+    },
+    "prefer": true
+  },
+  "dumbbell-hang-clean-jerk": {
+    "raw": "dumbbell-hang-clean-jerk.mp4",
+    "generated": "2026-12-03",
+    "clip": {
+      "slug": "ai-dumbbell-hang-clean-jerk",
+      "start": 2.083,
+      "end": 4.583,
+      "loop_err": 4.17,
+      "crop": [
+        22,
+        2,
+        948,
+        948
+      ],
+      "studio": [
+        240,
+        238,
+        239
+      ]
+    },
+    "prefer": true
+  },
+  "kettlebell-press": {
+    "raw": "kettlebell-press.mp4",
+    "generated": "2026-12-03",
+    "clip": {
+      "slug": "ai-kettlebell-press",
+      "start": 1.208,
+      "end": 4.333,
+      "loop_err": 4.29,
+      "crop": [
+        -20,
+        -16,
+        972,
+        972
+      ],
+      "studio": [
+        244,
+        244,
+        241
+      ]
+    },
+    "prefer": true
+  },
+  "clean-pull": {
+    "raw": "clean-pull.mp4",
+    "generated": "2026-12-09",
+    "prefer": true
+  },
+  "goblet-lunge": {
+    "raw": "goblet-lunge.mp4",
+    "track": true,
+    "max_clip": 2.0,
+    "generated": "2026-12-03",
+    "clip": {
+      "slug": "ai-goblet-lunge",
+      "start": 3.542,
+      "end": 5.0,
+      "loop_err": 20.22,
+      "crop": [
+        -64,
+        8,
+        972,
+        972
+      ],
+      "studio": [
+        232,
+        231,
+        232
+      ]
+    },
+    "prefer": true
+  },
+  "back-rack-lunge": {
+    "raw": "back-rack-lunge.mp4",
+    "track": true,
+    "max_clip": 2.0,
+    "generated": "2026-12-03",
+    "clip": {
+      "slug": "ai-back-rack-lunge",
+      "start": 0.542,
+      "end": 2.458,
+      "loop_err": 37.91,
+      "crop": [
+        -38,
+        14,
+        948,
+        948
+      ],
+      "studio": [
+        244,
+        243,
+        242
+      ]
+    },
+    "prefer": true
+  },
+  "medicine-ball-sit-up": {
+    "raw": "medicine-ball-sit-up.mp4",
+    "generated": "2026-12-03",
+    "clip": {
+      "slug": "ai-medicine-ball-sit-up",
+      "start": 1.5,
+      "end": 4.292,
+      "loop_err": 3.79,
+      "crop": [
+        -23,
+        67,
+        958,
+        958
+      ],
+      "studio": [
+        234,
+        233,
+        232
+      ]
+    },
+    "prefer": true,
+    "speed": 1.7
+  },
+  "front-rack-carry": {
+    "raw": "front-rack-carry.mp4",
+    "generated": "2026-12-09",
+    "prefer": true,
+    "track": true,
+    "max_clip": 2.0
+  },
+  "gorilla-row": {
+    "raw": "gorilla-row.mp4",
+    "generated": "2026-12-03",
+    "clip": {
+      "slug": "ai-gorilla-row",
+      "start": 0.833,
+      "end": 5.0,
+      "loop_err": 7.72,
+      "crop": [
+        134,
+        206,
+        688,
+        688
+      ],
+      "studio": [
+        243,
+        243,
+        244
+      ]
+    },
+    "prefer": true
+  },
+  "ring-support": {
+    "raw": "ring-support.mp4",
+    "generated": "2026-12-09",
+    "prefer": true
+  },
+  "pike-push-up": {
+    "raw": "pike-push-up.mp4",
+    "generated": "2026-12-03",
+    "clip": {
+      "slug": "ai-pike-push-up",
+      "start": 3.208,
+      "end": 4.75,
+      "loop_err": 2.57,
+      "crop": [
+        64,
+        108,
+        908,
+        908
+      ],
+      "studio": [
+        244,
+        243,
+        244
+      ]
+    },
+    "prefer": true
+  },
+  "dumbbell-pullover": {
+    "raw": "dumbbell-pullover.mp4",
+    "generated": "2026-12-03",
+    "clip": {
+      "slug": "ai-dumbbell-pullover",
+      "start": 1.75,
+      "end": 4.667,
+      "loop_err": 1.18,
+      "crop": [
+        -31,
+        19,
+        1030,
+        1030
+      ],
+      "studio": [
+        246,
+        245,
+        244
+      ]
+    },
+    "prefer": true
+  },
+  "burpee-over-bar": {
+    "raw": "burpee-over-bar.mp4",
+    "generated": "2026-12-09",
+    "prefer": true
+  },
+  "sandbag-lunge": {
+    "raw": "sandbag-lunge.mp4",
+    "track": true,
+    "max_clip": 2.0,
+    "generated": "2026-12-03",
+    "clip": {
+      "slug": "ai-sandbag-lunge",
+      "start": 1.208,
+      "end": 3.208,
+      "loop_err": 20.49,
+      "crop": [
+        18,
+        4,
+        972,
+        972
+      ],
+      "studio": [
+        245,
+        245,
+        244
+      ]
+    },
+    "prefer": true
+  },
+  "hang-pull": {
+    "raw": "hang-pull.mp4",
+    "generated": "2026-12-09",
+    "prefer": true
+  },
+  "burpee-to-target": {
+    "raw": "burpee-to-target.mp4",
+    "generated": "2026-12-03",
+    "clip": {
+      "slug": "ai-burpee-to-target",
+      "start": 1.375,
+      "end": 4.125,
+      "loop_err": 3.32,
+      "crop": [
+        -36,
+        -24,
+        972,
+        972
+      ],
+      "studio": [
+        222,
+        222,
+        220
+      ]
+    },
+    "prefer": true
+  },
+  "snatch-pull": {
+    "raw": "snatch-pull.mp4",
+    "generated": "2026-12-09",
+    "prefer": true
+  },
+  "burpee-broad-jump": {
+    "raw": "burpee-broad-jump.mp4",
+    "generated": "2026-12-09",
+    "prefer": true,
+    "track": true,
+    "max_clip": 2.0
+  },
+  "sandbag-clean": {
+    "raw": "sandbag-clean.mp4",
+    "prefer": true,
+    "generated": "2026-12-03",
+    "clip": {
+      "slug": "ai-sandbag-clean",
+      "start": 1.5,
+      "end": 5.5,
+      "loop_err": 9.25,
+      "crop": [
+        40,
+        62,
+        880,
+        880
+      ],
+      "studio": [
+        245,
+        245,
+        245
+      ]
+    }
+  },
+  "burpee-pull-up": {
+    "raw": "burpee-pull-up.mp4",
+    "prefer": true,
+    "generated": "2026-12-03",
+    "clip": {
+      "slug": "ai-burpee-pull-up",
+      "start": 2.208,
+      "end": 5.875,
+      "loop_err": 4.94,
+      "crop": [
+        -74,
+        -62,
+        1012,
+        1012
+      ],
+      "studio": [
+        233,
+        232,
+        232
+      ]
+    }
+  },
+  "jerk-dip": {
+    "raw": "jerk-dip.mp4",
+    "generated": "2026-12-09",
+    "prefer": true
+  },
+  "sandbag-carry": {
+    "raw": "sandbag-carry.mp4",
+    "prefer": true,
+    "generated": "2026-12-03",
+    "track": true,
+    "max_clip": 2.0,
+    "clip": {
+      "slug": "ai-sandbag-carry",
+      "start": 1.042,
+      "end": 3.042,
+      "loop_err": 24.81,
+      "crop": [
+        121,
+        89,
+        826,
+        826
+      ],
+      "studio": [
+        244,
+        243,
+        243
+      ]
+    }
+  },
+  "chin-up": {
+    "raw": "chin-up.mp4",
+    "prefer": true,
+    "generated": "2026-12-03",
+    "clip": {
+      "slug": "ai-chin-up",
+      "start": 3.208,
+      "end": 5.083,
+      "loop_err": 2.08,
+      "crop": [
+        46,
+        60,
+        852,
+        852
+      ],
+      "studio": [
+        241,
+        239,
+        239
+      ]
+    }
+  },
+  "single-dumbbell-overhead-lunge": {
+    "raw": "single-dumbbell-overhead-lunge.mp4",
+    "prefer": true,
+    "generated": "2026-12-03",
+    "track": true,
+    "max_clip": 2.0,
+    "clip": {
+      "slug": "ai-single-dumbbell-overhead-lunge",
+      "start": 3.167,
+      "end": 5.167,
+      "loop_err": 22.77,
+      "crop": [
+        -50,
+        -22,
+        1008,
+        1008
+      ],
+      "studio": [
+        234,
+        234,
+        234
+      ]
+    }
+  },
+  "single-dumbbell-hang-clean-jerk": {
+    "raw": "single-dumbbell-hang-clean-jerk.mp4",
+    "generated": "2026-12-09",
+    "prefer": true
+  },
+  "stairs": {
+    "raw": "stairs.mp4",
+    "generated": "2026-12-09",
+    "prefer": true
+  },
+  "dumbbell-split-jerk": {
+    "raw": "dumbbell-split-jerk.mp4",
+    "generated": "2026-12-09",
+    "prefer": true
+  }
+}

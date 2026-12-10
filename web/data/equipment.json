@@ -1,0 +1,104 @@
+[
+  {
+    "id": "grips",
+    "name": "Palm leather grips",
+    "why": "Hanging from the bar / rings",
+    "tags": [
+      "hang"
+    ],
+    "he": "עוריות"
+  },
+  {
+    "id": "jump-rope",
+    "name": "Skipping rope",
+    "why": "Single / double / triple unders",
+    "tags": [
+      "jump-rope"
+    ],
+    "he": "חבל קפיצה"
+  },
+  {
+    "id": "knee-pads",
+    "name": "Knee protectors",
+    "why": "Lunges and squats - knees on the floor / deep knee bend",
+    "tags": [
+      "lunge"
+    ],
+    "he": "ברכיות",
+    "ids": [
+      "air-squat",
+      "jump-squat",
+      "pistol",
+      "goblet-squat",
+      "front-squat",
+      "back-squat",
+      "overhead-squat",
+      "zercher-squat",
+      "sandbag-squat",
+      "dumbbell-front-squat",
+      "dumbbell-overhead-squat",
+      "bulgarian-split-squat",
+      "cossack-squat",
+      "thruster",
+      "dumbbell-thruster",
+      "wall-ball",
+      "squat-clean",
+      "hang-squat-clean",
+      "squat-snatch",
+      "hang-squat-snatch",
+      "dumbbell-squat-snatch"
+    ]
+  },
+  {
+    "id": "shin-guards",
+    "name": "Shin guards",
+    "he": "מגיני שוק",
+    "why": "Barbell lifts from the floor (deadlifts, snatches, cleans) - the bar scrapes the shins",
+    "tags": [],
+    "ids": [
+      "deadlift",
+      "sumo-deadlift",
+      "sumo-deadlift-high-pull",
+      "romanian-deadlift",
+      "snatch-pull",
+      "clean-pull",
+      "power-snatch",
+      "squat-snatch",
+      "split-snatch",
+      "muscle-snatch",
+      "power-clean",
+      "squat-clean",
+      "split-clean",
+      "clean-and-jerk",
+      "clean-and-push-jerk",
+      "power-clean-split-jerk",
+      "ground-to-overhead",
+      "pendlay-row"
+    ]
+  },
+  {
+    "id": "wrist-wraps",
+    "name": "Wrist wraps",
+    "he": "מגיני מפרק",
+    "why": "Heavy overhead: overhead squat, push press, push jerk",
+    "tags": [],
+    "ids": [
+      "overhead-squat",
+      "dumbbell-overhead-squat",
+      "push-press",
+      "dumbbell-push-press",
+      "push-jerk",
+      "dumbbell-push-jerk",
+      "hang-clean-push-jerk",
+      "clean-and-push-jerk"
+    ]
+  },
+  {
+    "id": "long-socks",
+    "name": "Long socks",
+    "why": "Rope climbs - protect your shins",
+    "tags": [
+      "rope-climb"
+    ]
+  }
+]

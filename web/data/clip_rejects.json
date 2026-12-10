@@ -1,0 +1,318 @@
+{
+ "russian-kettlebell-swing": {
+  "clips": [
+   "the-kettlebell-swing"
+  ],
+  "why": [
+   "Clip is the American swing (bell finishes overhead); Russian swing must stop at eye/shoulder height with arms roughly horizontal."
+  ]
+ },
+ "burpee-over-bar": {
+  "clips": [
+   "the-burpee",
+   "ai-burpee-over-bar"
+  ],
+  "why": [
+   "Clip is a plain burpee with a jump-and-clap and no barbell; coaches program lateral burpees over the bar.",
+   "Orientation is muddled: he lies parallel to the bar but then turns to face the camera/bar and hops forward, often one foot at a time; not a clear lateral two-foot jump over the bar. Bar perspective also shifts."
+  ]
+ },
+ "ground-to-overhead": {
+  "clips": [
+   "the-clean-and-jerk"
+  ],
+  "why": [
+   "Clip is a barbell clean and split jerk, but every coach line is a Plate GTOH (bumper plate held by the rims taken from floor to overhead)."
+  ]
+ },
+ "goblet-squat": {
+  "clips": [
+   "the-dumbbell-front-squat"
+  ],
+  "why": [
+   "Clip shows two dumbbells on the shoulders (DB front squat) and is slow; goblet squat is one kettlebell held at the chest."
+  ]
+ },
+ "hang-clean-push-jerk": {
+  "clips": [
+   "the-hang-clean-and-push-jerk"
+  ],
+  "why": [
+   "Clip is a barbell hang squat clean and push jerk, but every coach line is a dumbbell version (2DB, also 1DB single-arm)."
+  ]
+ },
+ "dumbbell-strict-press": {
+  "clips": [
+   "the-shoulder-press"
+  ],
+  "why": [
+   "Clip is a barbell strict press; coaches program half-kneeling single-arm kettlebell strict presses (and bottom-up KB press)."
+  ]
+ },
+ "back-rack-lunge": {
+  "clips": [
+   "the-walking-lunge"
+  ],
+  "why": [
+   "Clip is an unweighted forward walking lunge (and slow); coaches program barbell back-rack reverse lunges."
+  ]
+ },
+ "sandbag-lunge": {
+  "clips": [
+   "the-walking-lunge"
+  ],
+  "why": [
+   "Clip is an unweighted walking lunge (and slow); coaches program sandbag walking lunges."
+  ]
+ },
+ "hang-pull": {
+  "clips": [
+   "the-sumo-deadlift-high-pull",
+   "ai-hang-pull"
+  ],
+  "why": [
+   "Clip is a sumo deadlift high pull (wide stance, bar to the chin); coaches program a high-hang (snatch/clean) pull.",
+   "Starts from below the knee, not high hang; bar is pulled to the shoulders like a high pull; a smeared/melted frame around 1.0 s."
+  ]
+ },
+ "ring-support": {
+  "clips": [
+   "the-ring-dip",
+   "ai-ring-support"
+  ],
+  "why": [
+   "Clip shows ring dips (repeatedly lowering and pressing); ring support hold is a static lockout at the top.",
+   "He stands with feet on the floor holding low rings; not a support hold."
+  ]
+ },
+ "dumbbell-overhead-lunge": {
+  "clips": [
+   "dumbbell-overhead-walking-lunge"
+  ],
+  "why": [
+   "Clip shows two dumbbells overhead; coaches program a single-dumbbell overhead lunge."
+  ]
+ },
+ "burpee-to-target": {
+  "clips": [
+   "the-burpee"
+  ],
+  "why": [
+   "Plain burpee with an overhead clap (and slow, 4.7 s/rep); a burpee to target/plate needs the jump to touch an overhead target."
+  ]
+ },
+ "snatch-pull": {
+  "clips": [
+   "the-snatch",
+   "ai-snatch-pull"
+  ],
+  "why": [
+   "Clip shows a full squat snatch with the bar caught overhead; a snatch pull has no catch.",
+   "Bar goes all the way overhead to a locked-out snatch; this is a power snatch, not a snatch pull."
+  ]
+ },
+ "box-jump-over": {
+  "clips": [
+   "the-box-jump"
+  ],
+  "why": [
+   "Clip shows a box jump with full stand on top and a step down backwards to the start side; a box jump-over must cross to the other side of the box."
+  ]
+ },
+ "push-press": {
+  "clips": [
+   "the-push-press",
+   "ai-push-press"
+  ],
+  "why": [
+   "Push press drive is correct, but the 0.79 s loop only shows dip-to-lockout and then jumps instantly back from overhead to the rack position every loop.",
+   "Dip goes to a full deep squat below parallel; this is a thruster, not a push press (push press uses a shallow quarter dip with upright torso)."
+  ]
+ },
+ "hand-release-push-up": {
+  "clips": [
+   "the-push-up",
+   "ai-hand-release-push-up"
+  ],
+  "why": [
+   "Regular push-up; the hands never leave the floor at the bottom.",
+   "Hands never leave the floor at the bottom; it is a regular push-up, not a hand-release push-up."
+  ]
+ },
+ "jump-squat": {
+  "clips": [
+   "the-air-squat"
+  ],
+  "why": [
+   "Clip is a slow air squat (3.7 s/rep) with no jump."
+  ]
+ },
+ "burpee-broad-jump": {
+  "clips": [
+   "the-burpee",
+   "ai-burpee-broad-jump"
+  ],
+  "why": [
+   "Clip is a plain burpee jumping in place; a burpee broad jump travels forward with a two-foot broad jump.",
+   "The jump at the end is an almost vertical hop with no arm swing and no forward travel; a broad jump must leap clearly forward horizontally."
+  ]
+ },
+ "box-step-over": {
+  "clips": [
+   "the-box-step-up"
+  ],
+  "why": [
+   "Clip is a bodyweight box step-up that steps back down on the same side; coaches program 2DB box step-overs that cross the box."
+  ]
+ },
+ "sandbag-clean": {
+  "clips": [
+   "the-medicine-ball-clean"
+  ],
+  "why": [
+   "Clip is a medicine-ball clean; coaches program a heavy sandbag clean (and sandbag-over-the-shoulder)."
+  ]
+ },
+ "romanian-deadlift": {
+  "clips": [
+   "the-deadlift"
+  ],
+  "why": [
+   "Clip is a conventional deadlift from the floor with bent knees; an RDL starts standing and hinges with minimal knee bend to mid-shin."
+  ]
+ },
+ "handstand-hold": {
+  "clips": [
+   "freestanding-handstand"
+  ],
+  "why": [
+   "Clip shows a freestanding handstand kick-up where the athlete only reaches vertical in the last frames; coaches program chest-to-wall handstand holds."
+  ]
+ },
+ "chin-up": {
+  "clips": [
+   "the-strict-pull-up"
+  ],
+  "why": [
+   "Clip is a pull-up with an overhand (pronated) grip; a chin-up uses an underhand grip with palms facing the athlete."
+  ]
+ },
+ "clean-pull": {
+  "clips": [
+   "the-deadlift",
+   "ai-clean-pull"
+  ],
+  "why": [
+   "Clip is a plain conventional deadlift; a clean pull ends with explosive hip extension and shrug.",
+   "Bar is pulled up to the shoulders (high pull/near clean); a clean pull ends at full hip extension with the bar at hip level."
+  ]
+ },
+ "burpee-pull-up": {
+  "clips": [
+   "the-burpee"
+  ],
+  "why": [
+   "Clip is a plain burpee with no pull-up bar; a burpee pull-up finishes with a jump to a pull-up."
+  ]
+ },
+ "goblet-lunge": {
+  "clips": [
+   "the-walking-lunge"
+  ],
+  "why": [
+   "Clip is a bodyweight forward walking lunge with no weight; coaches program goblet reverse lunges holding a DB/KB at the chest."
+  ]
+ },
+ "medicine-ball-sit-up": {
+  "clips": [
+   "the-abmat-sit-up"
+  ],
+  "why": [
+   "Clip is a slow AbMat sit-up with no implement (8 s per rep); coaches program med-ball / plate sit-ups."
+  ]
+ },
+ "front-rack-carry": {
+  "clips": [
+   "the-farmer-carry",
+   "ai-front-rack-carry"
+  ],
+  "why": [
+   "Clip is a dumbbell farmer carry with weights at the sides; coaches program a double-kettlebell front-rack carry/hold.",
+   "Barbell front-rack walk; coaches wrote two kettlebells in the front rack"
+  ]
+ },
+ "jerk-dip": {
+  "clips": [
+   "the-push-jerk",
+   "ai-jerk-dip"
+  ],
+  "why": [
+   "Clip is a full push jerk with the bar driven overhead; a jerk dip ('Pausing Dip') is only the dip-and-drive with the bar staying on the shoulders.",
+   "Dip is too deep with hips pushed back and torso tipping forward (looks like a half squat); no pause at bottom for 'Pausing Dip'. Plate fully hides the head."
+  ]
+ },
+ "sandbag-carry": {
+  "clips": [
+   "the-farmer-carry"
+  ],
+  "why": [
+   "Clip is a dumbbell farmer carry; coaches program a sandbag bear-hug walk/hold."
+  ]
+ },
+ "gorilla-row": {
+  "clips": [
+   "ai-bent-over-row"
+  ],
+  "why": [
+   "AI clip is a barbell bent-over row; a gorilla row uses two kettlebells on the floor rowed one at a time."
+  ]
+ },
+ "pull-over": {
+  "clips": [
+   "the-pull-over"
+  ],
+  "why": [
+   "Clip is a gymnastics bar hip pullover; coaches mean '1DB Pull Overs' (lying dumbbell pullover)."
+  ]
+ },
+ "pike-push-up": {
+  "clips": [
+   "handstand-push-up-variations"
+  ],
+  "why": [
+   "Clip is a wall handstand push-up; a pike push-up keeps the feet on the floor (or a box) with hips high."
+  ]
+ },
+ "dumbbell-push-jerk": {
+  "clips": [
+   "the-dumbbell-push-jerk"
+  ],
+  "why": [
+   "Clip is a two-dumbbell push jerk with a long overhead hold; the only coach line is '1DB Split Jerks' (one dumbbell, split landing)."
+  ]
+ },
+ "windmill": {
+  "clips": [
+   "ai-windmill"
+  ],
+  "why": [
+   "AI clip shows a shallow lateral lean with the bottom hand only reaching the knee, not a hip hinge down toward the floor."
+  ]
+ },
+ "devil-press-double": {
+  "clips": [
+   "ai-devil-press-double"
+  ],
+  "why": [
+   "Dumbbells are cleaned to the shoulders and then pressed; no swing between the legs straight to overhead; loop cuts from shoulders to bent over dumbbells"
+  ]
+ },
+ "single-dumbbell-hang-clean-jerk": {
+  "clips": [
+   "ai-single-dumbbell-hang-clean-jerk"
+  ],
+  "why": [
+   "Not a hang and not a jerk. He squats the dumbbell down to ankle/floor level before the clean, which makes it a floor/squat clean rather than starting from the hang above the knee. Overhead, the legs stay straight with no dip-and-drive, so it is a strict press, not a jerk. Single dumbbell is correct."
+  ]
+ }
+}

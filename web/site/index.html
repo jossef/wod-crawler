@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f2f0eb">
+  <title>WOD</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111'/%3E%3Crect x='6' y='14.5' width='20' height='3' rx='1.5' fill='%23ff4f1f'/%3E%3Crect x='5' y='10' width='3.5' height='12' rx='1.5' fill='%23fff'/%3E%3Crect x='23.5' y='10' width='3.5' height='12' rx='1.5' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@500;600&family=Heebo:wght@500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=fdb95533">
+  <link rel="stylesheet" href="tv.css?v=eb994199">
+</head>
+<body data-mode="brief">
+
+  <header class="top">
+    <button class="brand" id="home" aria-label="Latest workout"><span class="brand-mark" aria-hidden="true"></span>WOD</button>
+    <nav class="day" aria-label="Workout date">
+      <button class="icon-btn" id="prev" aria-label="Previous day" title="Previous day (←)"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <div class="day-label"><span id="dow"></span><b id="date"></b></div>
+      <button class="icon-btn" id="next" aria-label="Next day" title="Next day (→)"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+    </nav>
+    <div class="tracks" id="tracks" role="tablist" aria-label="Class"></div>
+  </header>
+
+  <main class="page" id="page">
+    <section class="sum">
+      <h1 id="hero-title"></h1>
+      <span class="sum-time" id="stats"></span>
+      <ul class="gear-chips" id="gear-list" aria-label="Bring"></ul>
+      <button class="start" id="start" title="TV mode: watch the whole workout play out (T)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>TV mode</span></button>
+    </section>
+
+    <div id="parts" class="boards"></div>
+
+    <footer class="foot">
+      <details class="fold">
+        <summary>Glossary</summary>
+        <dl class="gloss">
+          <dt>AMRAP</dt><dd>As many rounds (or reps) as possible in the time given.</dd>
+          <dt>EMOM / E2MOM</dt><dd>Every minute (or every 2 minutes) on the minute: start new work when the clock hits the mark.</dd>
+          <dt>For time / RFT</dt><dd>Finish the work as fast as you can. RFT = rounds for time.</dd>
+          <dt>Superset</dt><dd>Two or more exercises back-to-back, then rest.</dd>
+          <dt>43/30 kg</dt><dd>Men’s / women’s weight. “2×22.5/15 kg” = two dumbbells. Scale down if you need to.</dd>
+          <dt>5×5 · 5-5-3-3-3</dt><dd>Sets × reps, or the reps of each set in order.</dd>
+          <dt>@ 70%</dt><dd>Percent of your best single lift (1RM).</dd>
+          <dt>Tempo 3-1-X-1</dt><dd>Seconds lowering – pause at the bottom – lifting (X = fast) – pause at the top.</dd>
+          <dt>1RM / 3RM</dt><dd>The heaviest weight you can lift for 1 (or 3) reps.</dd>
+        </dl>
+      </details>
+      <details class="fold">
+        <summary>Coach’s text</summary>
+        <pre id="raw"></pre>
+        <a id="source" target="_blank" rel="noopener">Open the original post ↗</a>
+      </details>
+      <p class="credit">Movement videos from the <a href="https://www.crossfit.com/crossfit-movements" target="_blank" rel="noopener">CrossFit movement library</a>.</p>
+    </footer>
+  </main>
+
+  <!-- exercise focus -->
+  <dialog class="focus" id="focus" aria-labelledby="f-name">
+    <div class="f-media">
+      <div class="f-stage" id="f-stage"></div>
+      <button class="f-nav prev" id="f-prev" aria-label="Previous exercise"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="f-nav next" id="f-next" aria-label="Next exercise"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+    <div class="f-info">
+      <button class="icon-btn f-close" id="f-close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <p class="eyebrow" id="f-where"></p>
+      <div class="f-amount" id="f-amount"></div>
+      <h2 id="f-name"></h2>
+      <p class="f-load" id="f-load"></p>
+      <p class="f-note" id="f-note"></p>
+      <div class="f-gear" id="f-gear"></div>
+      <div class="f-actions">
+        <button class="pill" id="f-original"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Watch full CrossFit video</span></button>
+        <a class="pill ghost" id="f-link" target="_blank" rel="noopener">crossfit.com ↗</a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- guided workout -->
+  <section class="play" id="play" hidden aria-live="polite">
+    <div class="p-top">
+      <div class="p-where"><span id="hud-part"></span><b id="hud-headline"></b></div>
+      <div class="p-clock"><span id="hud-clock-label">Time</span><b id="hud-clock">0:00</b><em id="hud-window"></em></div>
+    </div>
+    <div class="p-progress"><i id="hud-bar"></i></div>
+
+    <div class="p-main">
+      <div class="p-video" id="p-video"></div>
+      <div class="p-card" id="hud-card">
+        <span class="p-round" id="hud-round"></span>
+        <div class="p-amount"><b id="hud-big"></b><span id="hud-unit"></span></div>
+        <h2 id="hud-name"></h2>
+        <p class="p-load" id="hud-load"></p>
+        <div class="p-next" id="hud-next"></div>
+      </div>
+    </div>
+
+    <div class="p-controls">
+      <button class="icon-btn" id="hud-exit" aria-label="Exit workout" title="Exit (Esc)"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <button class="icon-btn" id="hud-prev" aria-label="Back one step" title="Back (←)"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="done" id="hud-done"><span id="hud-done-label">Done</span><kbd>space</kbd></button>
+      <button class="icon-btn" id="hud-pause" aria-label="Pause" title="Pause (P)"><svg viewBox="0 0 24 24"><path id="hud-pause-icon" d="M8 5v14M16 5v14"/></svg></button>
+      <button class="icon-btn" id="hud-sound" aria-label="Sound on" title="Sound"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path id="hud-sound-wave" d="M16 9a4 4 0 010 6"/></svg></button>
+    </div>
+
+    <div class="overlay" id="overlay" hidden>
+      <div class="ov-card">
+        <p class="eyebrow" id="ov-eyebrow"></p>
+        <h2 id="ov-title"></h2>
+        <p id="ov-text"></p>
+        <div id="ov-moves" class="ov-moves"></div>
+        <div id="ov-diagram"></div>
+        <div class="ov-actions">
+          <button class="pill ghost" id="ov-secondary"></button>
+          <button class="pill" id="ov-primary"></button>
+        </div>
+      </div>
+      <div class="countdown" id="countdown" hidden></div>
+    </div>
+  </section>
+
+  <template id="gear-icons">
+    <svg data-id="jump-rope" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="4" width="7" height="15" rx="3.5"/><rect x="34" y="4" width="7" height="15" rx="3.5"/><path d="M10.5 19c0 18 8 25 13.5 25S37.5 37 37.5 19"/></svg>
+    <svg data-id="long-socks" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 4h14v24l6 6a6 6 0 0 1-8.5 8.5L17 31Z"/><path d="M17 10h14M17 15h14"/></svg>
+    <svg data-id="knee-pads" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 5c-2 9-2 29 0 38h20c2-9 2-29 0-38Z"/><ellipse cx="24" cy="24" rx="6.5" ry="8"/><path d="M13 13h22M13 35h22"/></svg>
+    <svg data-id="grips" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h40"/><path d="M15 9v9c0 3 2 5 4 5h10c2 0 4-2 4-5V9"/><path d="M17 23l-3 19h20l-3-19"/><circle cx="24" cy="32" r="2.5"/></svg>
+    <svg data-id="shin-guards" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 4h18a3 3 0 0 1 3 3v21c0 9-6 15-12 16-6-1-12-7-12-16V7a3 3 0 0 1 3-3Z"/><path d="M11 13h26M11 29h26"/><path d="M24 17v8"/></svg>
+    <svg data-id="wrist-wraps" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 4v13M31 4v13"/><rect x="12" y="17" width="24" height="14" rx="3"/><path d="M18 17l6 14M24 17l6 14"/><path d="M17 31v13M31 31v13"/><path d="M36 22c5 0 6 6 1 6"/></svg>
+  </template>
+
+  <script type="module" src="js/app.js?v=959545b1"></script>
+</body>
+</html>
